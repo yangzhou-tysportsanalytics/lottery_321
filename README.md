@@ -212,6 +212,7 @@ feeds Online Appendix Table C.5, and the decomposition files `C3_…` feed the p
 | H.33 | `defer/`, `compare_primary_defer/`, `robustness_headlines_defer.csv` | `analysis.py`, `robustness_headlines.py` |
 | H.34 | `native_contributions/case_1.json` … `case_4.json` | `native_contributions.py` |
 | H.35 | `exploratory_7/E7_3_positive_part.csv`, `E7_3_positive_part_diagnostics.csv` | `exploratory_7.py positive` |
+| H.36 | `ssac27/reversal_signs_by_chart.csv` | `tools/ssac27/make_figures.py` |
 
 `exploratory_5/` holds every output of the fifth exploratory set. The paper uses two of them (H.24b and H.29). The
 other `E5_1`–`E5_4` files repeat analyses of the fourth set with other parameter values, `E5_5_pool32_…` re-reads
